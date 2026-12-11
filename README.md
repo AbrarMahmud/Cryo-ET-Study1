@@ -2,7 +2,6 @@
 
 A cryo-electron microscope can tilt the sample only part of the way, so some viewing angles are never recorded. This gap, the **missing wedge**, stretches every 3D tomogram along z. This notebook simulates that stretch for six proteins, then measures it in a real, open tomogram.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/Cryo-ET-study1/blob/main/cryoet_end_to_end_CZII.ipynb)
 
 ## What the notebook does
 
